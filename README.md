@@ -260,4 +260,4 @@ Explain the code differences from Python, focusing on static typing, interfaces,
 
 ## About
 
-This project is a beginner-focused TypeScript learning toolkit that pairs a CLI MVP with a web server MVP. It is designed to help learners move from command-line TypeScript programming to building a simple interactive backend-powered web application.
+This project is a beginner-focused TypeScript learning toolkit. It is designed to help learners move from command-line TypeScript programming to building a simple interactive backend-powered web application.
